@@ -1,0 +1,3 @@
+# The GRs over max_pages (department.yml) that are plain text: no page with an image, no old fonts. The import
+# step reads them all the same. Written by `mahdept inputs` from the crawler's pdfinfos: never edit it here.
+202612041117178739	22 pages

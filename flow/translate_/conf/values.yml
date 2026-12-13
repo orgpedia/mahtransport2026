@@ -1,0 +1,32 @@
+# Written by `mahdept values` from department.yml (make does it before every docflow command): never edit it here.
+# flow.yml puts these in for ${name} when it loads (orgpedia/doc specs/docflow.md §P4a).
+data:
+  profiles: mh_gr-1
+  registry: empty
+  memory: empty
+profiles: mh_gr-1
+masthead_names: परिवहन\s*विभाग
+masthead_words: परिवहन
+max_pages: 20
+ocr: indic
+cloud_vision_budget: 1.0
+department:
+  code: mahtransport2026
+  parent: mahhome
+  portal_from: '2026-06-24'
+  kind: department
+  names:
+    en: Transport Department
+  masthead:
+    names:
+    - परिवहन विभाग
+  max_pages: 20
+  cloud_vision_budget: 1.0
+  ocr: indic
+  set_aside:
+    rules: []
+  shared_lists: LFS/mahGRs/flow/mahtransport2026/common
+  data:
+    profiles: mh_gr-1
+    registry: empty
+    memory: empty

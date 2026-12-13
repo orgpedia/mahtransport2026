@@ -1,0 +1,11 @@
+{
+  "name": "202610141736536639.pdf",
+  "file_id": null,
+  "source": {
+    "path": "input/pdfs/2026-10/202610141736536639.pdf",
+    "sha256": "acc2ef50713a0ff48d742aa9c8eba2a2a802590552d8882e81bd570ce9832a97",
+    "sha1": "6YFAOJXNKUPFEFTORYH3ODHAGOIMQK6D"
+  },
+  "status": "skipped",
+  "reason": "37 pages, over max_pages 20"
+}
