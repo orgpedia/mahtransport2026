@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mahtransport2026.orgpedia.in/sitemap.xml
