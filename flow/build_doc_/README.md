@@ -22,6 +22,7 @@ Over 105 files (written by `docflow export`).
 | role_check | `core:marker_sequence` | warning | 1 | 1.0% | 1 |
 | role_check | `core:section_missing` | warning | 1 | 1.0% | 1 |
 | block_check | `core:table_review` | info | 22 | 21.0% | 47 |
-| block_check | `core:block_unfinished` | info | 17 | 16.2% | 22 |
+| block_check | `core:block_unfinished` | info | 17 | 16.2% | 21 |
 | block_check | `core:lines_run_together` | info | 1 | 1.0% | 1 |
+| main_text | `core:split_disagrees` | info | 16 | 15.2% | 16 |
 <!-- /issues -->

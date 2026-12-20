@@ -2,7 +2,7 @@
  "dept": "mahtransport2026",
  "grs": 105,
  "set_aside": 0,
- "date": "2026-12-15",
+ "date": "2026-12-20",
  "run": {
   "listed": 105,
   "to_read": 105,
@@ -107,10 +107,10 @@
    "from 2020": 1.0
   },
   "no signature section": {
-   "all": 1.9,
+   "all": 1.0,
    "before 2010": null,
    "2010-2019": null,
-   "from 2020": 1.9
+   "from 2020": 1.0
   },
   "a section found without its heading": {
    "all": 21.0,
@@ -344,13 +344,13 @@
   },
   "no signature section": {
    "all": [
-    2,
+    1,
     105
    ],
    "before 2010": null,
    "2010-2019": null,
    "from 2020": [
-    2,
+    1,
     105
    ]
   },
@@ -507,7 +507,7 @@
   "core:block_unfinished": {
    "step": "block_check",
    "severity": "info",
-   "issues": 22,
+   "issues": 21,
    "share": 16.2,
    "grs": 17
   },
@@ -538,6 +538,13 @@
    "issues": 29,
    "share": 13.3,
    "grs": 14
+  },
+  "core:split_disagrees": {
+   "step": "main_text",
+   "severity": "info",
+   "issues": 16,
+   "share": 15.2,
+   "grs": 16
   },
   "core:cell_spill": {
    "step": "table_check",
