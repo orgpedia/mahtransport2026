@@ -5,10 +5,10 @@
     "path": "input/pdfs/2026-12/202612111206052639.pdf",
     "sha256": "6e14f33ad86ad0642e444c26c2ee955ea48270f2196ba7b8c20cf73ba72b1c34",
     "sha1": "2QD5GYOZ7SQ2KK5TAQF5SQLVVGFQH4YL",
-    "record_hash": "63bd1c0a05d223e8"
+    "record_hash": "1c8018eafe28b670"
   },
   "state": {
-    "last_revision": 29,
+    "last_revision": 31,
     "edits_file": "202612111206052639.pdf.edits.yml",
     "edits_hash": "",
     "steps": {},
@@ -18,7 +18,7 @@
       "text_kind": "1512a0181937d7e7 bd4c8f0506f2a237 1",
       "page_ocr": "044aff3aeed09909 4ce241a5ac7c705b 1",
       "ocr_doubt": "7639524d646f9b46 86cf5b1eac8dd96a 1",
-      "budget_ocr": "0e675cba6a80d88e 078607e99d873bd8 1",
+      "budget_ocr": "4909a7202814a9da 078607e99d873bd8 1",
       "gcv_page": "cef17de9e48a782f b81ffa87e173dc10 1",
       "words": "f617b8c235dc604f 3ed9c82c70d0a4c2 1",
       "text_check": "86ffa22b58653ec4 b5e9d8b1fede0e29 1",
@@ -209,11 +209,11 @@
   "image_pages": 5,
   "output": {
     "path": "../../export/build_doc_/202612111206052639.pdf.govdoc.json.zst",
-    "sha256": "a8fea68ba8caca627a53c5e366941f76ef94e6d1eaf7f2c3bf20dfc25f1c5bec",
-    "sha1": "D7PHPRXNNQFUXJFNXJIPOVH7CWZETC4Y",
-    "size": 42728,
-    "revision": 29
+    "sha256": "544d57495789c5f577ad9270c375d09495ff9c9d4084e19d27041f83a69109fc",
+    "sha1": "HQQO42HKCYEXCCVEWKSQPIFPQ7GNPXTO",
+    "size": 42573,
+    "revision": 31
   },
   "fingerprint_applies": "3c7a0b3916bb526c",
-  "fingerprint": "013edd3f3032652a"
+  "fingerprint": "8897bd6dfcb52a9b"
 }
